@@ -1,7 +1,10 @@
 import qrcode
 
 
-img = qrcode.make('Some data here')
+website = input("Enter the website URL: ")
+
+img = qrcode.make(website)
 type(img)  # qrcode.image.pil.PilImage
-img.save("some_file.png")
+img.save("output.png")
+
 
